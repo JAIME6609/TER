@@ -63,7 +63,7 @@ Notes
   to ingest real telemetry CSVs while preserving the same Results artifact contract.
 * No additional figures/tables are created beyond those needed for 5.1–5.3.
 
-Author: Auto-generated research pipeline for the chapter Results section.
+Authors: Jaime Aguilar Ortiz et. al.
 """
 
 from __future__ import annotations
